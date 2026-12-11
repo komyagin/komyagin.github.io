@@ -1,20 +1,20 @@
 :root {
   /* Primitive palette */
-  --p-mist: oklch(0.855 0.035 215);
-  --p-mist-light: oklch(0.918 0.024 213);
-  --p-charcoal: oklch(0.30 0.014 140);
-  --p-sage: oklch(0.89 0.03 140);
-  --p-signal: oklch(0.96 0.21 115);
+  --p-ivory: oklch(0.979779 0.008563 84.572);
+  --p-ivory-light: oklch(0.994198 0.006926 88.641);
+  --p-charcoal: oklch(0.307187 0.002825 197.009);
+  --p-sand: oklch(0.947 0.020 92);
+  --p-signal: oklch(0.967983 0.211006 109.769);
   --p-cyan: oklch(0.64 0.16 245);
   --p-pink: oklch(0.86 0.10 330);
-  --p-yellow: oklch(0.90 0.19 105);
+  --p-yellow: oklch(0.828261 0.159034 97.039);
 
   /* Semantic palette */
-  --surface: var(--p-mist);
-  --surface-light: var(--p-mist-light);
-  --surface-hover: var(--p-sage);
+  --surface: var(--p-ivory);
+  --surface-light: var(--p-ivory-light);
+  --surface-hover: var(--p-sand);
   --text: var(--p-charcoal);
-  --text-muted: oklch(0.39 0.025 190);
+  --text-muted: oklch(0.44 0.010 90);
   --signal: var(--p-signal);
   --line: color-mix(in oklch, var(--text) 26%, transparent);
   --line-strong: color-mix(in oklch, var(--text) 58%, transparent);
