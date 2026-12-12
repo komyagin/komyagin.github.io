@@ -2,7 +2,7 @@
 
 [![pages-build-deployment](https://github.com/komyagin/komyagin.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/komyagin/komyagin.github.io/actions/workflows/pages/pages-build-deployment)
 
-Personal portfolio of Semyon Komyagin — Principal Software Test Automation Engineer exploring AI agent development.
+Personal portfolio of Semyon Komyagin — Principal Software Test Automation Engineer building backend systems, test automation, and a small home lab to run them in.
 
 ## Local preview
 
